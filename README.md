@@ -700,6 +700,7 @@ Following the withdrawal of Russian troops from Bucha (Ukraine) in March 2022, i
 | Tech stack | [looot-techstack](https://github.com/loootai/looot-techstack) | Self-hosted (MIT), reverse lookup by technology; paid looot API may be available |
 | Neighbor IPs | [BGP.he](https://bgp.he.net) | CIDR |
 | Reputation | [VirusTotal](https://virustotal.com) | `vt ip_info <ip>` |
+| VPN, proxy & Tor check | [VPNDetection](https://vpndetection.io/?utm_source=osint-bible&utm_medium=referral&utm_campaign=listing) | Shows if an IP address is a VPN, a residential proxy, Tor or a hosting server, and whose network it's on |
 | Quick scan | [Nmap-online](https://nmap.online) | no VPN |
 | Subdomains | Subdomain Center | `https://www.subdomain.center` |
 | Subdomains | SubdomainRadar | `https://www.subdomainradar.io` |
